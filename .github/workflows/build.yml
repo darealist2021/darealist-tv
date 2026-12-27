@@ -1,5 +1,9 @@
 name: Build app
-on: [push, workflow_dispatch]
+on:
+  push:
+    paths:
+      - app.zip
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
