@@ -22,7 +22,8 @@ jobs:
         env:
           KEYSTORE: ${{ secrets.KEYSTORE }}
       - run: |
-          cp app/build/outputs/apk/debug/app-debug.apk DAREALIST-TV.apk
-          gh release create "build-${{ github.run_number }}" DAREALIST-TV.apk --title "Build ${{ github.run_number }}" --notes "DAREALIST TV"
+          cp app/build/outputs/apk/debug/app-debug.apk STREAM-ZONE-IPTV.apk
+          cp STREAM-ZONE-IPTV.apk DAREALIST-TV.apk
+          gh release create "build-${{ github.run_number }}" STREAM-ZONE-IPTV.apk DAREALIST-TV.apk --title "Build ${{ github.run_number }}" --notes "STREAM ZONE IPTV"
         env:
           GH_TOKEN: ${{ github.token }}
